@@ -113,23 +113,23 @@
 
 ```bash
 # Milvus 配置
-MILVUS_HOST=10.5.108.210
+MILVUS_HOST=
 MILVUS_PORT=19530
 MILVUS_USER=root
-MILVUS_PASSWORD=myMilvus
+MILVUS_PASSWORD=
 
 # Xinference LLM 配置
-LLM_API_BASE=http://10.5.180.13:9997/v1
+LLM_API_BASE=http://127.0.0.1:9997/v1
 LLM_MODEL=Qwen2.5-14B-Instruct
-LLM_API_KEY=sk-87259325app01
+LLM_API_KEY=sk-
 LLM_TEMPERATURE=0.1
 LLM_MAX_TOKENS=1000
 LLM_TIMEOUT=60
 
 # Xinference Embedding 配置
-EMBEDDING_API_BASE=http://10.5.180.13:9997/v1
+EMBEDDING_API_BASE=http://127.0.0.1:9997/v1
 EMBEDDING_MODEL=bge-large-zh-v1.5
-EMBEDDING_API_KEY=sk-87259325app01
+EMBEDDING_API_KEY=sk-
 
 # Firecrawl API 配置
 FIRECRAWL_API_KEY=fc-9c17402e585b4dd28d7a792eb4232da9
@@ -150,7 +150,7 @@ FIRECRAWL_API_KEY=fc-9c17402e585b4dd28d7a792eb4232da9
 
 ```bash
 git clone <repository_url>
-cd mcp-agentic-rag2
+cd mcp-agentic-rag
 ```
 
 ### 2. 安装依赖
