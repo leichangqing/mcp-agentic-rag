@@ -39,10 +39,10 @@ from rag_app import FAQEngine, PYTHON_FAQ_TEXT  # 假设 FAQEngine 代码已经�
 load_dotenv()
 
 # === Config ===
-MILVUS_HOST = os.getenv("MILVUS_HOST", "10.5.108.210")
+MILVUS_HOST = os.getenv("MILVUS_HOST", "127.0.0.1")
 MILVUS_PORT = os.getenv("MILVUS_PORT", "19530")
 MILVUS_USER = os.getenv("MILVUS_USER", "root")
-MILVUS_PASSWORD = os.getenv("MILVUS_PASSWORD", "myMilvus")
+MILVUS_PASSWORD = os.getenv("MILVUS_PASSWORD", "")
 COLLECTION_NAME = "python_faq_collection_cn"
 HOST = "0.0.0.0"
 PORT = 8080
